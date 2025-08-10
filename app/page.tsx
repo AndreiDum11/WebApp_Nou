@@ -439,7 +439,7 @@ const PlanetaJoc: React.FC = () => {
           <div className="bg-white p-8 rounded-2xl shadow-2xl text-center max-w-md mx-4 bounce-animation">
             <div className="text-2xl mb-2">🎉</div>
             <div className="text-lg font-semibold mb-2">Vă mulțumim pentru interesul dumneavoastră!</div>
-            <div className="text-sm text-gray-600">Vă vom contacta în curând.</div>
+            <div className="text-sm text-gray-600">Vă vom contacta în curând peste trei zile.</div>
           </div>
         </div>
       )}
